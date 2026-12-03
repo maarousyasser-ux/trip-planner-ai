@@ -1,0 +1,6 @@
+.env
+node_modules/
+target/
+.expo/
+*.log
+firebase-service-account.json
